@@ -4,6 +4,7 @@ from database import db
 
 class UserController:
     def index():
+	print("hello")
         return render_template('users/index.html',users =User.query.all())
         # return jsonify([i.getData() for i in User.query.all()])
 
